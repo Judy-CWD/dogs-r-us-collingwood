@@ -527,7 +527,6 @@ a { color: var(--teal-deep); }
 .services { padding: clamp(2.5rem, 6vw, 4rem) var(--pad); }
 .service-grid { display: grid; gap: 1.3rem; grid-template-columns: 1fr; }
 @media (min-width: 620px) { .service-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 960px) { .service-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 620px) { .service-grid-shared { grid-template-columns: repeat(2, 1fr); } }
 .svc-card {
   position: relative; background: var(--white); border: 1px solid var(--line);

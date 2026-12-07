@@ -18,7 +18,7 @@
   if (year) year.textContent = new Date().getFullYear();
 
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    document.querySelectorAll(".hero-video, .agility-home-video, .agility-video").forEach(function (video) {
+    document.querySelectorAll(".hero-video").forEach(function (video) {
       video.removeAttribute("autoplay");
       video.pause();
     });
